@@ -1,0 +1,877 @@
+{
+  "athens": {
+    "id": "athens",
+    "name": "Athens",
+    "era": "greece",
+    "blurb": "The Agora at the height of the Classical age — marble stoas, olive trees, and philosophers arguing in the shade.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of the ancient Athenian Agora during golden hour, imbued with a warm, inviting Mediterranean light. The overall tone is serene and majestic, capturing the grandeur of classical Greece under a clear blue sky. The expansive open-air marketplace is paved with large, irregular stone blocks, worn smooth by centuries of foot traffic. Dominating the foreground and midground are numerous market stalls, constructed from simple wooden frames and draped with woven cloths in earthy tones, displaying various goods such as terracotta amphorae and bolts of fabric. The agora is encircled by a series of imposing white marble columns, showcasing both Doric and Ionic orders, their fluted shafts catching the low sunlight. A long, colonnaded stoa, with a terracotta-tiled roof, stretches along one side of the marketplace, providing shaded walkways. In the distance, atop a prominent hill, the majestic Acropolis rises, crowned by several terracotta-roofed temples, including the iconic Parthenon, its marble gleaming in the golden light. Scattered throughout the plaza and along its periphery are ancient olive trees, their gnarled trunks and silvery-green foliage providing natural accents. The market stalls are arranged in clusters across the stone-paved plaza, with the white marble columns forming a grand perimeter around the central activity. The stoa runs parallel to one edge of the agora, offering a clear architectural boundary. The olive trees are interspersed among the stalls and columns, providing shade and visual interest. The Acropolis, with its temples, stands prominently on the distant hill, overlooking the entire scene. The 360 scene is faultless.",
+    "splat": "/worlds/athens/world.spz",
+    "collider": "/worlds/athens/collider.glb",
+    "thumbnail": "/worlds/athens/thumb.webp",
+    "pano": "/worlds/athens/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/a57c1d85-ee93-4d40-b8f6-600c90984600",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ],
+    "floorY": -1.27
+  },
+  "rome": {
+    "id": "rome",
+    "name": "Rome",
+    "era": "rome",
+    "blurb": "The Forum Romanum at its imperial peak — triumphal arches, the Senate house, and travertine everywhere.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of the Roman Forum in the 1st century CE, at the zenith of the Roman Empire, imbued with a dramatic and sunlit atmosphere. The overall tone is one of grandeur and timeless majesty, capturing the architectural splendor of ancient Rome. Grand basilicas constructed from travertine and marble dominate the landscape, their imposing facades reflecting the midday sun. A magnificent triumphal arch stands prominently, its intricate carvings detailing historical victories. The columned Temple of Saturn rises majestically, its ancient stones bearing witness to centuries of worship and civic life. The Curia, the Senate house, with its robust structure, signifies the heart of Roman governance. Red-tiled rooftops adorn various structures, adding a vibrant contrast to the pale stone. Numerous statues, meticulously carved, stand atop pedestals, depicting emperors, gods, and revered figures, each contributing to the forum's rich narrative. A broad, stone-paved via, meticulously laid with large, flat stones, traverses the forum, providing a clear path through the monumental complex. Elegant cypress trees, with their slender, dark forms, punctuate the scene, providing natural vertical accents against the architectural backdrop. The triumphal arch is positioned centrally, with the Temple of Saturn to its left and the Curia to its right. The basilicas stretch along the periphery of the forum, framing the central open space. Statues are strategically placed along the via and in front of key buildings. The cypress trees are interspersed among the structures, creating a harmonious blend of nature and architecture. The 360 scene is faultless.",
+    "splat": "/worlds/rome/world.spz",
+    "collider": "/worlds/rome/collider.glb",
+    "thumbnail": "/worlds/rome/thumb.webp",
+    "pano": "/worlds/rome/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/eaa4a0bf-2ff8-4908-b642-9e8a40a4ae24",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ],
+    "floorY": -0.65
+  },
+  "acropolis": {
+    "id": "acropolis",
+    "name": "The Acropolis",
+    "era": "greece",
+    "blurb": "Atop the sacred rock beside the Parthenon, marble gleaming over all of Athens.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of the Acropolis in ancient Athens, Greece, during the golden hour, imbued with a warm, majestic tone. The summit is paved with pristine marble, reflecting the soft, golden light of the setting sun. Dominating the vista is the Parthenon temple, its towering white Doric marble columns rising majestically, supporting a pediment adorned with intricately painted sculptures. Nearby, the Erechtheion stands with its distinctive Caryatid maiden columns, showcasing exquisite architectural detail. The colossal bronze statue of Athena Promachos gleams in the warm light, a formidable presence on the sacred ground. The marble paving extends across the summit, providing a clean, expansive surface. Far below, the sprawling city of Athens unfolds, a tapestry of ancient structures and bustling life, stretching towards the distant hills and the shimmering Mediterranean Sea under a clear blue sky. The Parthenon occupies a central position on the Acropolis, with the Erechtheion situated to its north. The statue of Athena Promachos stands between the Parthenon and the Propylaea, facing east. The city of Athens lies spread out at the base of the Acropolis, with the hills and sea forming the distant horizon. The 360 scene is faultless.",
+    "splat": "/worlds/acropolis/world.spz",
+    "collider": "/worlds/acropolis/collider.glb",
+    "thumbnail": "/worlds/acropolis/thumb.webp",
+    "pano": "/worlds/acropolis/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/715fa20f-92ce-4df6-9257-ff8e42602946",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ],
+    "floorY": -1.94
+  },
+  "sounion": {
+    "id": "sounion",
+    "name": "Cape Sounion",
+    "era": "greece",
+    "blurb": "The Temple of Poseidon on a cliff above the wine-dark Aegean.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of the Temple of Poseidon at Cape Sounion, set in ancient Greece around 440 BCE during the late afternoon. The overall tone is majestic and serene, capturing the timeless grandeur of the ancient structure against a dramatic natural backdrop. The gleaming white marble Doric temple stands proudly on a rugged cliff promontory, its tall, fluted columns reaching towards the sky. The deep blue Aegean Sea stretches out below, its surface gently rippling under a golden sunlight that bathes the entire scene. The coastline is dramatic, characterized by steep, rocky cliffs that plunge into the sea. Scrubby Mediterranean vegetation, resilient and sparse, clings to the rocky terrain around the temple. A series of marble steps leads up to the temple, worn smooth by centuries of use. A gentle sea breeze rustles through the air, carrying the scent of salt and distant flora. On the horizon, several distant islands are visible, appearing as faint silhouettes against the bright sky. The temple's columns are arranged in a classic Doric peristyle, supporting a robust entablature. The marble steps ascend from the promontory's edge, culminating at the temple's base. The scrubby vegetation is scattered across the cliff face and around the temple's immediate vicinity. The Aegean Sea extends infinitely from the base of the cliffs, meeting the distant islands on the horizon. The 360 scene is faultless.",
+    "splat": "/worlds/sounion/world.spz",
+    "collider": "/worlds/sounion/collider.glb",
+    "thumbnail": "/worlds/sounion/thumb.webp",
+    "pano": "/worlds/sounion/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/7e7af5cf-0813-4fcf-89cc-cd54156c6d87",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ],
+    "floorY": -1.8
+  },
+  "piraeus": {
+    "id": "piraeus",
+    "name": "Piraeus Harbor",
+    "era": "greece",
+    "blurb": "The bustling port of Athens — triremes, docks, and merchants from across the sea.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of the bustling harbor of Piraeus in 5th century BCE, bathed in bright, clear morning light. The overall tone is one of industrious activity and ancient maritime grandeur. Numerous wooden triremes, formidable warships, and various merchant sailing ships are moored along the stone quays and wooden docks, their hulls reflecting in the calm blue Mediterranean bay. Ship sheds, constructed from sturdy timber, line the waterfront, providing shelter for vessels undergoing maintenance or construction. Coiled ropes, meticulously arranged, lie on the wharf, indicating the constant work of sailors and dockhands. Stacks of amphorae, some empty and some filled, are neatly piled near warehouses, awaiting transport or distribution. These warehouses, with their distinctive terracotta roofs, stand as testament to the port's commercial importance. The tranquil blue waters of the bay stretch out, reflecting the clear sky above, while gulls circle overhead, their calls echoing across the harbor. The stone quays are robust and well-maintained, providing stable mooring points for the diverse fleet. The wooden docks extend into the water, allowing for easier loading and unloading of cargo. The ship sheds are positioned directly behind the quays, offering convenient access to the moored vessels. The coiled ropes are placed on the wharf, adjacent to the ships. The amphorae are stacked near the entrances of the terracotta-roofed warehouses, which are set back from the immediate waterfront. The 360 scene is faultless.",
+    "splat": "/worlds/piraeus/world.spz",
+    "collider": "/worlds/piraeus/collider.glb",
+    "thumbnail": "/worlds/piraeus/thumb.webp",
+    "pano": "/worlds/piraeus/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/bcfa62f0-60ae-47f1-9df0-9fc1afd27e06",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ],
+    "floorY": -2.52
+  },
+  "parthenon": {
+    "id": "parthenon",
+    "name": "Inside the Parthenon",
+    "era": "greece",
+    "blurb": "The dim cella of the great temple, before the gold-and-ivory statue of Athena.",
+    "caption": "The scene is the interior cella of the Parthenon temple in ancient Athens, rendered in a photorealistic and historically accurate style, evoking a sacred and awe-inspiring atmosphere. The towering chryselephantine statue of Athena Parthenos, crafted by Phidias, dominates the central space, its gold robes gleaming and ivory skin radiating a divine presence. Athena wears a helmet and holds a winged Nike in one hand and a shield in the other. This colossal statue rises majestically between two tiers of Doric columns, which line the interior of the cella, supporting the structure with their fluted shafts and simple capitals. A dim, sacred light filters into the space, originating from the grand doorway, casting long shadows and highlighting the statue's intricate details. The floor is composed of polished marble, reflecting the subdued light and the architectural grandeur. Above, painted ceiling beams stretch across the expanse, adorned with intricate patterns that hint at the rich artistic traditions of the 5th century BCE. The warm Mediterranean light, though dim, imbues the scene with a sense of ancient reverence and timeless beauty. The statue of Athena Parthenos stands centrally, flanked by the Doric columns that form a colonnade around it. The marble floor extends throughout the cella, leading towards the doorway where the light enters. The painted ceiling beams are positioned directly above the statue and the columns, completing the architectural enclosure. The 360 scene is faultless.",
+    "splat": "/worlds/parthenon/world.spz",
+    "collider": "/worlds/parthenon/collider.glb",
+    "thumbnail": "/worlds/parthenon/thumb.webp",
+    "pano": "/worlds/parthenon/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/9bd22815-ce60-4669-8d6b-9cf12f396a30",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "dionysus": {
+    "id": "dionysus",
+    "name": "Theatre of Dionysus",
+    "era": "greece",
+    "blurb": "The birthplace of drama on the south slope of the Acropolis.",
+    "caption": "The scene is a photorealistic and historically accurate depiction of the Theatre of Dionysus on the south slope of the Athenian Acropolis, bathed in warm Mediterranean light. The overall tone is majestic and ancient, evoking the grandeur of classical Greek civilization. A great semicircular theatre dominates the foreground, its curved stone seating tiers meticulously carved into the natural hillside. These tiers ascend gracefully, providing an expansive view of the performance area. At the heart of the theatre lies a perfectly circular orchestra, its surface smooth and level, featuring a prominent stone altar positioned centrally. Behind the orchestra, a magnificent marble skene stage building stands, its architectural details reflecting the sophisticated craftsmanship of the 4th century BCE. The imposing Acropolis rock rises majestically above the theatre, forming a dramatic backdrop and asserting its historical significance. Beyond the theatre and the Acropolis, the ancient city of Athens stretches into the distance, its structures and layout hinting at a bustling urban center. The stone seating tiers are arranged in concentric arcs, each row slightly elevated above the one in front, ensuring clear sightlines. The circular orchestra is directly in front of the skene building, with the stone altar at its precise center. The marble skene building is positioned at the base of the Acropolis rock, which looms directly behind it. The city of Athens extends outward from the base of the Acropolis, encompassing the surrounding landscape. The 360 scene is faultless.",
+    "splat": "/worlds/dionysus/world.spz",
+    "collider": "/worlds/dionysus/collider.glb",
+    "thumbnail": "/worlds/dionysus/thumb.webp",
+    "pano": "/worlds/dionysus/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/7df2aff5-2009-4cde-8df7-52a8c843b450",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "academy": {
+    "id": "academy",
+    "name": "Plato's Academy",
+    "era": "greece",
+    "blurb": "The olive grove school where Plato taught — geometry and philosophy among the trees.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of Plato's Academy outside ancient Athens, bathed in the soft, warm glow of Mediterranean morning light. The overall tone is serene and contemplative, evoking a sense of timeless wisdom and natural beauty. A sacred grove of ancient olive and plane trees dominates the foreground, their gnarled trunks and dense canopies providing ample shade. Marble walkways, meticulously crafted and worn smooth by centuries of foot traffic, wind gracefully through the grove. A grand colonnaded gymnasium stands prominently, its Doric columns supporting a sturdy entablature, reflecting the architectural elegance of 4th century BCE Greece. Nearby, exedra benches, carved from white marble, invite quiet contemplation and discussion. Low altars dedicated to the Muses are strategically placed within the grove, adorned with simple, unlit offerings. A carefully maintained garden enclosure, brimming with indigenous flora, adds a touch of cultivated nature to the wilder grove. In the far distance, the formidable city walls of Athens are visible, their stone ramparts a testament to the city's enduring strength. The olive trees, with their silvery-green leaves, are interspersed with the broader, darker foliage of the plane trees, creating a rich tapestry of greens. The marble walkways are wide and well-maintained, leading towards the gymnasium. The colonnaded gymnasium is a substantial structure, its columns evenly spaced and supporting a roof that provides shelter. The exedra benches are arranged in semicircular formations, facing inward towards open spaces within the grove. The altars to the Muses are small, rectangular blocks of marble, unadorned save for their dedications. The garden enclosure is delineated by a low stone wall, containing a variety of flowering plants and shrubs. The city walls in the distance are a faint but distinct line against the horizon, suggesting the proximity of urban life to this tranquil academic retreat. The 360 scene is faultless.",
+    "splat": "/worlds/academy/world.spz",
+    "collider": "/worlds/academy/collider.glb",
+    "thumbnail": "/worlds/academy/thumb.webp",
+    "pano": "/worlds/academy/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/9060c39c-37bb-400c-9ba7-8a6e55a06c0c",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "lyceum": {
+    "id": "lyceum",
+    "name": "Aristotle's Lyceum",
+    "era": "greece",
+    "blurb": "The peripatetic school where Aristotle walked and lectured.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of Aristotle's Lyceum in 4th century BCE ancient Athens, imbued with a warm, inviting Mediterranean light. The overall tone is one of scholarly tranquility and classical grandeur, reflecting a place of profound learning and philosophical discourse. A colonnaded peripatos walkway, constructed from pristine white marble, encircles a central palaestra courtyard. The courtyard itself is a meticulously maintained open space, featuring a symmetrical arrangement of plane trees with broad, verdant canopies that cast dappled shadows upon the ground. Interspersed throughout the scene are numerous marble columns, each meticulously carved with fluted shafts and Doric capitals, supporting the architectural framework of the peripatos. A classical fountain, crafted from white marble, stands prominently within the courtyard, its basin filled with clear, still water. Scattered across various surfaces, including the benches and the ground, are numerous papyrus scrolls, some partially unrolled, suggesting recent study or contemplation. Simple wooden benches, designed for quiet reflection or discussion, are strategically placed along the walkway and within the courtyard. In the near distance, a sanctuary dedicated to Apollo Lykeios is visible, its white marble facade gleaming under the Mediterranean sun, adorned with intricate friezes depicting mythological scenes. The colonnaded peripatos walkway forms a continuous loop around the palaestra courtyard. The plane trees are evenly spaced within the courtyard, creating natural shaded areas. The marble columns are integral to the peripatos, supporting its roof structure. The fountain is centrally located within the palaestra courtyard. The scrolls and benches are distributed throughout the peripatos and courtyard, inviting interaction. The sanctuary of Apollo Lykeios is situated just beyond the main Lyceum complex, its entrance facing the courtyard. The 360 scene is faultless.",
+    "splat": "/worlds/lyceum/world.spz",
+    "collider": "/worlds/lyceum/collider.glb",
+    "thumbnail": "/worlds/lyceum/thumb.webp",
+    "pano": "/worlds/lyceum/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/2f26ee7f-afef-4aa2-bc9b-3a47eac83cbd",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "marathon": {
+    "id": "marathon",
+    "name": "Plain of Marathon",
+    "era": "greece",
+    "blurb": "The plain where Athens turned back the Persians in 490 BCE.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of the plain of Marathon in Attica, circa 490 BCE, imbued with the warm, clear light of the Mediterranean. The overall tone is one of solemn tranquility, reflecting the aftermath of a significant historical event. A broad coastal plain stretches across the landscape, characterized by dry, golden grasses that sway gently in an unseen breeze, interspersed with patches of marshland that introduce darker, more verdant tones. In the distance, rugged mountains rise majestically, forming a natural boundary to the plain, while the shimmering expanse of the bay lies beyond, its waters a deep azure under the bright sky. The most prominent feature on the plain is the great earthen burial mound, known as the Soros, which stands as a silent testament to the Athenian dead. Scattered across the dry grass near the mound are bronze shields and spears, remnants of a past conflict, glinting faintly in the sunlight. The marshy areas are situated closer to the mountains, creating a natural barrier between the higher ground and the coastal plain. The bay extends from the edge of the plain, meeting the horizon where the sky begins. The Soros is centrally located on the plain, a focal point around which the scattered artifacts are distributed. The mountains frame the background, providing a dramatic backdrop to the historical site. The 360 scene is faultless.",
+    "splat": "/worlds/marathon/world.spz",
+    "collider": "/worlds/marathon/collider.glb",
+    "thumbnail": "/worlds/marathon/thumb.webp",
+    "pano": "/worlds/marathon/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/f2680157-ef60-44c3-a528-ca95a9fd5d7d",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "delphi": {
+    "id": "delphi",
+    "name": "Delphi",
+    "era": "greece",
+    "blurb": "The navel of the world — the Oracle of Apollo on the slopes of Parnassus.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of the Sanctuary of Apollo at Delphi, set on the slopes of Mount Parnassus in the 4th century BCE. The overall tone is majestic and serene, bathed in warm Mediterranean light, evoking a sense of ancient grandeur and spiritual significance. The Sacred Way, a winding path, ascends uphill, flanked by numerous small marble treasuries, each intricately carved and gleaming under the sunlight. Bronze votive statues, depicting various figures and offerings, are strategically placed along this path, leading the eye towards the sanctuary's focal point. The path culminates at the grand Doric Temple of Apollo, majestically situated on its elevated terrace, its fluted columns and pediment showcasing classical architectural precision. Above the temple, carved into the mountainside, stands the ancient theatre, its tiered seating offering panoramic views of the entire sanctuary and the valley below. Dramatic cliffs, known as the Phaedriades, loom prominently, their rugged faces adding a formidable backdrop to the sacred site. Pine trees are scattered across the landscape, their dark green foliage contrasting with the lighter stone of the structures and the distant, hazy blue of the valley. The valley stretches far below, a vast expanse of natural beauty, completing the breathtaking vista. The Sacred Way winds from the foreground, leading directly to the Temple of Apollo, which is centrally positioned on its terrace. The theatre is situated directly above the temple, integrated into the mountain slope. The Phaedriades cliffs rise behind the temple and theatre, forming a natural boundary. Pine trees are interspersed among the treasuries and along the mountain slopes, while the valley extends outward from the base of the mountain. The 360 scene is faultless.",
+    "splat": "/worlds/delphi/world.spz",
+    "collider": "/worlds/delphi/collider.glb",
+    "thumbnail": "/worlds/delphi/thumb.webp",
+    "pano": "/worlds/delphi/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/48de7fd6-e576-4443-9916-24c71cc765f4",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "thermopylae": {
+    "id": "thermopylae",
+    "name": "Thermopylae",
+    "era": "greece",
+    "blurb": "The narrow pass where Leonidas and the 300 made their stand.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of the Thermopylae Pass in 480 BCE, imbued with the warm, clear light of the Mediterranean. The overall tone is one of ancient grandeur and strategic isolation, emphasizing the natural formidable defenses of the location. A narrow coastal mountain pass dominates the foreground, flanked by towering, sheer cliffs on one side and the expansive Malian Gulf on the other. Hot sulfur springs emit visible steam, rising from crevices in the rocky terrain, adding a mystical and rugged element to the landscape. A low, meticulously constructed stone defensive wall stretches across the pass, its rough-hewn blocks testament to ancient engineering. The ground is a rugged mix of scrub vegetation and exposed rock, characteristic of a harsh coastal environment. The Malian Gulf, a vast expanse of calm, blue water, stretches to the horizon on one side of the pass, reflecting the clear sky. Directly opposite the gulf, the sheer, imposing mountains rise abruptly, their rocky faces scarred by millennia of erosion. The low stone wall is positioned strategically within the narrowest part of the pass, acting as a formidable barrier between the mountains and the sea. The hot sulfur springs are located near the base of the cliffs, their vapor plumes drifting lazily upwards. The scrub and rock cover the terrain leading up to the base of the mountains and along the coastal edge. The 360 scene is faultless.",
+    "splat": "/worlds/thermopylae/world.spz",
+    "collider": "/worlds/thermopylae/collider.glb",
+    "thumbnail": "/worlds/thermopylae/thumb.webp",
+    "pano": "/worlds/thermopylae/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/c19e50ee-5811-4af2-828a-95c31538c2ff",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "thebes": {
+    "id": "thebes",
+    "name": "Thebes",
+    "era": "greece",
+    "blurb": "The seven-gated city of Oedipus and the Sacred Band.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of Ancient Thebes in Boeotia during the 4th century BCE, bathed in warm Mediterranean light. The overall tone is majestic and serene, showcasing a powerful Greek city in its prime. The fortified city is dominated by the Cadmea citadel, which rises prominently on a low hill, its massive stone walls forming an imposing defense. Seven distinct gates are integrated into these formidable walls, each constructed from large, precisely cut stone blocks. Within the city, terracotta-roofed houses are clustered together, their warm hues contrasting with the pale stone of the fortifications. A grand temple, characterized by its classical Greek architectural style with fluted columns and a pediment, stands as a central religious edifice. The agora, a bustling public space, is visible with various structures and open areas, suggesting its role as a civic and commercial hub. Beyond the city walls, the vast Boeotian plain stretches out, featuring expansive grazing lands that extend to the horizon. The Cadmea citadel occupies the highest point, with the city's residential areas and public buildings spreading out around its base. The massive stone walls encircle the entire city, with the seven gates strategically placed at various intervals. The temple and agora are situated within the city walls, likely near the center of the urban area. The terracotta-roofed houses are densely packed between the city walls and the citadel. The Boeotian plain begins immediately outside the city's fortifications. The 360 scene is faultless.",
+    "splat": "/worlds/thebes/world.spz",
+    "collider": "/worlds/thebes/collider.glb",
+    "thumbnail": "/worlds/thebes/thumb.webp",
+    "pano": "/worlds/thebes/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/a8bf0247-e4c5-429d-8ba0-174a2bc7cdb0",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "olympia": {
+    "id": "olympia",
+    "name": "Olympia",
+    "era": "greece",
+    "blurb": "The sacred Altis and the stadium where the Olympic Games were born.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of the Sanctuary of Olympia in the 4th century BCE, bathed in warm Mediterranean light. The overall tone is one of ancient grandeur and sacred tranquility, devoid of human presence. The sacred Altis grove forms the central focus, its ancient trees providing a verdant enclosure for the monumental structures within. Dominating the grove is the great Doric Temple of Zeus, its imposing columns and weathered stone reflecting centuries of reverence. Adjacent to it stands the older, more modest Temple of Hera, its architectural style hinting at an earlier era. At the foot of the Kronion hill, a series of treasuries are meticulously arranged, their facades showcasing the diverse architectural styles of the city-states that erected them. Numerous open-air altars, crafted from stone, are scattered throughout the sanctuary, bearing the marks of countless offerings. Bronze votive statues, depicting athletes and deities, stand as silent testaments to past devotions. Nearby, the running track of the stadium stretches out, its earthen embankments clearly defined, ready for ancient competitions. The Altis grove is positioned centrally, with the Temple of Zeus and the Temple of Hera standing prominently within its confines. The treasuries are aligned along the base of the Kronion hill, which rises majestically in the background. The open-air altars are interspersed among the trees and structures, while the bronze votive statues are strategically placed to honor the gods and heroes. The stadium's running track is situated to one side of the main sanctuary area, its embankments forming a distinct boundary. The 360 scene is faultless.",
+    "splat": "/worlds/olympia/world.spz",
+    "collider": "/worlds/olympia/collider.glb",
+    "thumbnail": "/worlds/olympia/thumb.webp",
+    "pano": "/worlds/olympia/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/b3b26845-c728-47d4-8e9c-5d62e57abac2",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "olympia_zeus": {
+    "id": "olympia_zeus",
+    "name": "Statue of Zeus",
+    "era": "greece",
+    "blurb": "Inside the temple, before Phidias’ gold-and-ivory Zeus — a wonder of the world.",
+    "caption": "The scene is the interior of the Temple of Zeus at Olympia, rendered in a photorealistic style with a historically accurate depiction of its grandeur. The overall tone is one of sacred reverence and awe, bathed in a warm, dim Mediterranean light that filters into the vast space. Dominating the central axis of the temple is the colossal chryselephantine statue of Zeus, a magnificent creation by Phidias, standing approximately 12 meters tall. Zeus is depicted seated on an ornate cedar throne, which is intricately inlaid with ebony, ivory, gold, and precious gems, showcasing unparalleled craftsmanship. In his right hand, Zeus holds a winged Nike, while his left hand grasps a scepter surmounted by an eagle, symbolizing his divine authority. The statue is flanked by two tiers of Doric columns, which rise majestically, supporting the temple's massive structure and creating a sense of immense scale. The floor is paved with large, polished stone slabs, reflecting the subtle light. The walls are adorned with intricate carvings and friezes, depicting mythological scenes that further enhance the sacred atmosphere. The ceiling, though partially obscured by the dim light, appears to be coffered, adding to the architectural complexity. The colossal statue of Zeus is positioned centrally within the temple, directly facing the entrance. The two tiers of Doric columns are arranged symmetrically on either side of the statue, forming a grand colonnade that leads the eye towards the deity. The ornate throne is directly beneath Zeus, providing a stable and elaborate base for the immense figure. The 360 scene is faultless.",
+    "splat": "/worlds/olympia_zeus/world.spz",
+    "collider": "/worlds/olympia_zeus/collider.glb",
+    "thumbnail": "/worlds/olympia_zeus/thumb.webp",
+    "pano": "/worlds/olympia_zeus/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/643e8061-22f2-4714-9ce7-7e67df8d5773",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "sparta": {
+    "id": "sparta",
+    "name": "Sparta",
+    "era": "greece",
+    "blurb": "The austere warrior city in the Eurotas valley, unwalled and proud.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of the agora of ancient Sparta in Laconia, Greece, during the 5th century BCE, imbued with a warm Mediterranean light. The overall tone is austere and grounded, reflecting the Spartan ethos. The central feature is a plain, dusty packed-earth square at street level, serving as the heart of the agora. This square is encircled by simple, low buildings constructed from unpainted stone, exhibiting a modest architectural style. Interspersed among these structures are austere Doric stone porticoes, their columns unadorned and robust. A plain stone altar stands within the square, its surface weathered by time. Adjacent to the main square is a training ground, or dromos, equipped with wooden racks holding numerous spears and round bronze hoplon shields, meticulously arranged for military drills. Just beyond the dromos, the reedy Eurotas River flows, its banks lined with natural vegetation. On the far horizon, the long, undulating ridge of Mount Taygetus rises, its silhouette a constant backdrop to the Spartan landscape. The low buildings and porticoes form a continuous perimeter around the central square. The stone altar is positioned centrally within the agora, a focal point for civic and religious activities. The dromos is situated to one side of the agora, with the wooden racks and shields clearly visible. The Eurotas River runs parallel to the dromos, separating it from the distant mountain range. Mount Taygetus stretches across the entire horizon, providing a majestic natural boundary. The 360 scene is faultless.",
+    "splat": "/worlds/sparta/world.spz",
+    "collider": "/worlds/sparta/collider.glb",
+    "thumbnail": "/worlds/sparta/thumb.webp",
+    "pano": "/worlds/sparta/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/1d78dff7-3a87-4e18-89c9-0788cf22bac1",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "corinth": {
+    "id": "corinth",
+    "name": "Corinth",
+    "era": "greece",
+    "blurb": "The wealthy crossroads city beneath the towering Acrocorinth.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of Ancient Corinth in the 5th century BCE, bathed in warm Mediterranean light. The overall tone is one of prosperity and grandeur, showcasing a vibrant Greek city at its zenith. Dominating the landscape is the archaic Doric Temple of Apollo, majestically situated on a prominent rise, its fluted columns and weathered stone exuding timeless architectural elegance. Below the temple, a bustling agora unfolds, its expansive open space surrounded by meticulously crafted colonnades that define the public square. Within the agora, the Peirene fountain, a vital water source, features prominently, its stone basin and flowing water a testament to ancient engineering. Towering dramatically above the entire city is the massive rock of the Acrocorinth citadel, its formidable fortifications crowning the peak, asserting a powerful presence over the urban sprawl. In the distant background, the shimmering expanse of the Gulf of Corinth stretches towards the horizon, its blue waters contrasting with the earthy tones of the city. The temple stands on an elevated platform, overlooking the agora below. The colonnades encircle the agora, creating a defined perimeter for the public space. The Peirene fountain is centrally located within the agora, accessible to all. The Acrocorinth citadel is positioned high above the city, providing a natural defensive stronghold. The Gulf of Corinth is visible beyond the city, forming the northern boundary of the landscape. The 360 scene is faultless.",
+    "splat": "/worlds/corinth/world.spz",
+    "collider": "/worlds/corinth/collider.glb",
+    "thumbnail": "/worlds/corinth/thumb.webp",
+    "pano": "/worlds/corinth/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/58cd3240-8180-4e9c-b89c-e04034841eb4",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "mycenae": {
+    "id": "mycenae",
+    "name": "Mycenae",
+    "era": "greece",
+    "blurb": "The citadel of Agamemnon and the Lion Gate.",
+    "caption": "The scene is a historically accurate and photorealistic depiction of the citadel of Mycenae in Bronze Age Greece, bathed in warm Mediterranean light. The overall tone is majestic and ancient, conveying the power and grandeur of this significant archaeological site. Massive Cyclopean stone walls, constructed from huge, irregularly shaped boulders, encircle the citadel, demonstrating the formidable engineering of the era. The iconic Lion Gate stands prominently, featuring a triangular relief sculpture above its lintel depicting two heraldic lionesses, their paws resting on an altar-like structure. The royal palace, known as the megaron, crowns the hilltop, its foundations and remaining structures indicating its former architectural significance. Grave circles, ancient burial sites, are visible within the citadel, hinting at the rich funerary practices of the Mycenaean civilization. The rugged Argolid hills, characterized by their dry, rocky terrain and sparse vegetation, form a natural backdrop, extending into the distance under a clear sky. The stone walls exhibit varying shades of grey and brown, with visible tool marks and weathering from millennia of exposure. The Lion Gate's relief is carved from a lighter stone, contrasting with the darker lintel and jambs. The megaron's remnants are situated at the highest point, offering commanding views of the surrounding landscape. The grave circles are distinct, circular arrangements of stones on the ground. The 360 scene is faultless.",
+    "splat": "/worlds/mycenae/world.spz",
+    "collider": "/worlds/mycenae/collider.glb",
+    "thumbnail": "/worlds/mycenae/thumb.webp",
+    "pano": "/worlds/mycenae/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/17c39744-b259-4f3d-b6eb-a95a56f88663",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "epidaurus": {
+    "id": "epidaurus",
+    "name": "Epidaurus",
+    "era": "greece",
+    "blurb": "The great theatre and the healing sanctuary of Asclepius.",
+    "caption": "The scene is a historically accurate and photorealistic depiction of the Theatre of Epidaurus and the Sanctuary of Asclepius, bathed in warm Mediterranean light. The overall tone is majestic and serene, evoking the grandeur of ancient Greece. The vast, perfectly proportioned Greek theatre dominates the upper portion of the scene, its pale stone seating tiers meticulously carved into a verdant green hillside. Below the theatre, a circular orchestra of packed earth forms the central performance area. Further down the slope, the healing sanctuary unfolds, featuring the distinctive circular Tholos, an intricately designed building with a colonnade. Adjacent to the Tholos stands the imposing Temple of Asclepius, characterized by its classical architectural elements and white marble. A dense pine forest encircles the entire complex, providing a natural, verdant backdrop that contrasts with the pale stone structures. The theatre's seating tiers ascend the hillside, curving gracefully around the orchestra. The Tholos is positioned to the left of the Temple of Asclepius within the sanctuary grounds. The pine forest extends around the perimeter of both the theatre and the sanctuary, creating a natural boundary. The 360 scene is faultless.",
+    "splat": "/worlds/epidaurus/world.spz",
+    "collider": "/worlds/epidaurus/collider.glb",
+    "thumbnail": "/worlds/epidaurus/thumb.webp",
+    "pano": "/worlds/epidaurus/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/7ac1e665-28c2-4ff9-8071-0b7fc3eb821b",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "olympus": {
+    "id": "olympus",
+    "name": "Mount Olympus",
+    "era": "greece",
+    "blurb": "The marble palace of the gods atop the highest peak in Greece.",
+    "caption": "The scene is a grand, open-air courtyard within the marble palace of the gods on Mount Olympus, rendered in a photorealistic style with historically accurate architectural details. The overall tone is majestic and serene, bathed in warm Mediterranean light. The courtyard is paved with a highly polished white marble floor, reflecting the clear, bright blue sky above. Tall, fluted Doric and Ionic columns, crafted from gleaming white marble, encircle the perimeter of the courtyard, supporting an unseen entablature. In the center of this expansive space, twelve golden thrones are arranged in a perfect circle, each intricately designed and radiating an aura of divine authority. Between the columns, classical statues of heroic figures and mythical creatures stand on marble pedestals, their forms sculpted with exquisite detail. Golden braziers, some emitting a soft, ethereal glow, are strategically placed around the courtyard, adding to the opulent atmosphere. The distant horizon reveals rugged mountain peaks, their summits appearing far below the celestial height of Olympus. The golden thrones are precisely positioned in the central circular arrangement, with the polished marble floor extending uniformly beneath them. The Doric and Ionic columns rise majestically around the entire courtyard, forming a continuous architectural boundary. The classical statues are placed at regular intervals between these columns, while the golden braziers are interspersed among the statues and near the thrones. The 360 scene is faultless.",
+    "splat": "/worlds/olympus/world.spz",
+    "collider": "/worlds/olympus/collider.glb",
+    "thumbnail": "/worlds/olympus/thumb.webp",
+    "pano": "/worlds/olympus/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/52e2a1e0-76d9-4ed7-a4c8-121031ebfb55",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "pella": {
+    "id": "pella",
+    "name": "Pella",
+    "era": "greece",
+    "blurb": "The Macedonian royal capital — birthplace of Alexander the Great.",
+    "caption": "The scene is a photorealistic and historically accurate depiction of Pella, the capital of ancient Macedon, set in the 4th century BCE, bathed in warm Mediterranean light. The overall tone is majestic and serene, showcasing the grandeur of a thriving Greek royal city. A magnificent colonnaded palace dominates the central vista, its white marble columns gleaming under the sun, supporting an intricately carved entablature. Wide, meticulously paved avenues, constructed from large, smooth flagstones, stretch throughout the city, guiding the eye towards various architectural marvels. Elegant courtyard houses, built from sun-baked bricks and stucco, line these avenues, each featuring open courtyards adorned with elaborate pebble-mosaic floors depicting mythological scenes and geometric patterns. The bustling agora, a central marketplace, is visible with its various stalls and public buildings, though devoid of human presence, emphasizing the architectural details. Beyond the city's structured beauty, the vast Macedonian plain extends outwards, a verdant expanse of fields and low-lying vegetation, eventually meeting the distant, hazy outlines of rugged mountains under a clear, azure sky. The palace stands as the focal point, with avenues radiating from its vicinity. The courtyard houses are arranged along the avenues, creating a sense of urban planning. The agora is situated in a prominent open space within the city, accessible from multiple avenues. The Macedonian plain stretches from the city's edge to the distant mountains, forming a natural backdrop. The 360 scene is faultless.",
+    "splat": "/worlds/pella/world.spz",
+    "collider": "/worlds/pella/collider.glb",
+    "thumbnail": "/worlds/pella/thumb.webp",
+    "pano": "/worlds/pella/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/c8a7f53d-23bc-4abd-8696-93d080ec3df5",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "delos": {
+    "id": "delos",
+    "name": "Delos",
+    "era": "greece",
+    "blurb": "The sacred island birthplace of Apollo and Artemis.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of the sacred island of Delos in the 5th century BCE, bathed in warm Mediterranean light. The overall tone is serene and majestic, capturing the ancient grandeur of the site. The central feature is the Terrace of the Lions, a prominent row of archaic white marble lion statues, each meticulously carved and facing the now-dry Sacred Lake. Beyond the Terrace, the imposing Temples of Apollo rise, their marble structures gleaming under the sun. Marble avenues, meticulously paved, crisscross the landscape, leading towards various architectural marvels and sacred sites. Scattered across the sun-bleached island are slender palm trees, their fronds swaying gently in the unseen breeze, providing sparse but vital greenery. The island itself is low-lying, its contours gently sloping towards the surrounding blue Aegean Sea, which stretches endlessly to the horizon. The white marble of the statues and temples contrasts sharply with the deep azure of the sea and the pale, sun-baked earth. The Sacred Lake, though now dry, retains its historical significance, its basin clearly defined. The Temples of Apollo stand as the architectural focal point, their columns and pediments showcasing classical Greek design. The marble avenues connect these significant structures, forming a network across the island. The Aegean Sea encircles the entire island, its calm surface reflecting the clear sky. The 360 scene is faultless.",
+    "splat": "/worlds/delos/world.spz",
+    "collider": "/worlds/delos/collider.glb",
+    "thumbnail": "/worlds/delos/thumb.webp",
+    "pano": "/worlds/delos/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/3dee1a43-16c8-46bb-b19a-be66a6dca01a",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "knossos": {
+    "id": "knossos",
+    "name": "Palace of Knossos",
+    "era": "greece",
+    "blurb": "The labyrinthine Minoan palace of King Minos, with its red columns and frescoes.",
+    "caption": "The scene is the Palace of Knossos on Crete, rendered in a photorealistic style, capturing the grandeur and historical accuracy of a Minoan Bronze Age palace. The overall tone is majestic and ancient, bathed in warm Mediterranean light. The multi-storey palace features distinctive downward-tapering columns, painted in alternating bands of red and black, supporting the various levels. Bright frescoes adorn the walls throughout the palace, depicting dynamic scenes of bulls, playful dolphins, and elaborate processions. The throne room is a focal point, showcasing an alabaster gypsum throne, intricately carved and flanked by painted griffins, their mythical forms guarding the royal seat. A large central courtyard serves as the heart of the palace, open to the sky and surrounded by the complex architecture. Light wells are strategically integrated into the design, channeling natural illumination into the interior spaces. Beyond the palace structures, ancient olive trees stand, their gnarled trunks and silver-green foliage characteristic of the Cretan landscape. The columns are positioned to support the upper floors, creating a sense of verticality and architectural complexity. The frescoes are integrated into the wall surfaces, providing vibrant narratives within the palace's corridors and chambers. The throne is centrally located within the throne room, with the painted griffins symmetrically placed on either side. The central courtyard is surrounded by the palace buildings, providing an open communal space. The light wells are cut into the palace structure, allowing sunlight to penetrate deep within. The olive trees are situated outside the main palace complex, forming a natural boundary. The 360 scene is faultless.",
+    "splat": "/worlds/knossos/world.spz",
+    "collider": "/worlds/knossos/collider.glb",
+    "thumbnail": "/worlds/knossos/thumb.webp",
+    "pano": "/worlds/knossos/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/93d1e73b-a375-40fa-b27f-169db8aa4023",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "rhodes": {
+    "id": "rhodes",
+    "name": "Colossus of Rhodes",
+    "era": "greece",
+    "blurb": "The towering bronze sun-god guarding the harbor — a wonder of the world.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of Mandraki Harbor in Rhodes, circa 280 BCE, bathed in warm Mediterranean light. The overall tone is majestic and awe-inspiring, highlighting an ancient wonder. An enormous bronze statue of the sun-god Helios dominates the harbor entrance, standing nude in the heroic Greek style. Helios wears a spiked sun-ray crown, and one hand is raised to shade his eyes, gazing out over the sea. The colossal figure stands firmly on a massive marble plinth, which is positioned directly beside the narrow entrance of Mandraki harbor. Below the statue, several Greek ships with their sails furled or partially unfurled navigate the calm, blue waters of the harbor. The ancient city of Rhodes stretches along the coastline behind the harbor, with its white and ochre buildings rising in tiers up the hillsides. The vast expanse of the Mediterranean Sea extends beyond the harbor, meeting a clear, bright sky. The city's architecture features classical Greek elements, with columns and pediments visible on prominent structures. The ships are triremes and biremes, meticulously detailed with their oars and rigging. The marble plinth is intricately carved with reliefs depicting mythological scenes. The bronze of the Colossus gleams under the sun, reflecting the warm light. The 360 scene is faultless.",
+    "splat": "/worlds/rhodes/world.spz",
+    "collider": "/worlds/rhodes/collider.glb",
+    "thumbnail": "/worlds/rhodes/thumb.webp",
+    "pano": "/worlds/rhodes/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/c14c0baa-c206-4584-b0fb-a648db03b12c",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "samos": {
+    "id": "samos",
+    "name": "Samos",
+    "era": "greece",
+    "blurb": "Island of Pythagoras and the colossal Temple of Hera.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of the Heraion sanctuary on the island of Samos during the 6th century BCE, bathed in warm Mediterranean light. The overall tone is majestic and serene, capturing the grandeur of ancient Greek architecture and its natural surroundings. The enormous Ionic Temple of Hera dominates the landscape, its \"forest\" of tall, slender columns rising majestically towards the sky. A sacred way, meticulously paved, stretches from the temple, flanked on both sides by an array of votive statues, each intricately carved and positioned with reverence. Beyond the sanctuary, the verdant hills of Samos roll gently, covered in lush Mediterranean vegetation, providing a vibrant green backdrop to the monumental structures. Further in the distance, the bustling harbor is visible, dotted with numerous Greek ships, their sails furled or unfurled, indicating maritime activity. The azure expanse of the Aegean Sea stretches beyond the harbor, meeting the horizon under a clear, bright sky. The temple's columns are fluted, supporting an elaborate entablature, and the sacred way is wide and well-maintained, leading directly to the temple's entrance. The statues lining the sacred way are varied in size and form, depicting deities, heroes, and dedications. The green hills are dotted with olive groves and other native flora, appearing untouched and wild. The ships in the harbor are triremes and other ancient Greek vessels, meticulously detailed with their rigging and hulls. The Aegean Sea is calm, reflecting the bright sky above. The 360 scene is faultless.",
+    "splat": "/worlds/samos/world.spz",
+    "collider": "/worlds/samos/collider.glb",
+    "thumbnail": "/worlds/samos/thumb.webp",
+    "pano": "/worlds/samos/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/80fff5ce-7d8b-4c74-9ef7-4aa846f7fa62",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "miletus": {
+    "id": "miletus",
+    "name": "Miletus",
+    "era": "greece",
+    "blurb": "The birthplace of philosophy and the first natural scientists.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of the ancient Ionian Greek port city of Miletus in the 6th century BCE, bathed in warm Mediterranean light. The overall tone is one of prosperity and architectural grandeur, showcasing a meticulously planned urban environment. The city is laid out on a precise grid, with broad streets paved with smooth, light-colored stone. Majestic marble colonnades line the main thoroughfares, supporting intricate entablatures and pediments that reflect the sophisticated Ionic architectural style. At the heart of the city lies a sprawling agora, a central public space surrounded by various civic buildings and stoas, all constructed from gleaming white marble. The harbor, a bustling hub of activity, is filled with numerous merchant ships, their sails furled, and their hulls laden with goods, moored alongside sturdy stone quays. Beyond the urban core, the sparkling blue waters of the Aegean Sea stretch to the horizon, meeting a coastline dotted with gentle, verdant hills. Several fine Ionic temples, distinguished by their elegant columns and ornate capitals, stand proudly on elevated platforms, overlooking the city and the sea. The buildings exhibit a harmonious blend of functionality and aesthetic beauty, with detailed carvings and friezes adorning their facades. The grid pattern of the city is evident in the precise alignment of streets and structures, creating a sense of order and advanced urban planning. The harbor is positioned at the edge of the city, with the Aegean Sea extending beyond it. The gentle hills rise in the distance, framing the coastal landscape. The 360 scene is faultless.",
+    "splat": "/worlds/miletus/world.spz",
+    "collider": "/worlds/miletus/collider.glb",
+    "thumbnail": "/worlds/miletus/thumb.webp",
+    "pano": "/worlds/miletus/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/ecd1a788-d646-455e-a246-4d8cc45eaae5",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "ephesus": {
+    "id": "ephesus",
+    "name": "Temple of Artemis",
+    "era": "greece",
+    "blurb": "The colossal Temple of Artemis at Ephesus — a wonder of the world.",
+    "caption": "The scene is a photorealistic and historically accurate depiction of the Temple of Artemis at Ephesus, as it would have appeared in the 4th century BCE, bathed in warm Mediterranean light. The overall tone is one of awe and grandeur, emphasizing the monumental scale and intricate artistry of the ancient structure. The immense Ionic marble temple dominates the landscape, its grand stepped platform rising majestically from the earth. A dense forest of 127 towering, sculpted columns encircles the temple, each column meticulously carved and supporting a richly painted pediment and friezes that depict mythological scenes and decorative motifs. Before the temple, a great altar stands, its stone weathered by time but still imposing, ready for ancient rituals. Beyond the temple and altar, the sprawling Ionian city of Ephesus unfolds, with its white and ochre buildings nestled among rolling hills that stretch towards the horizon. The architectural details of the temple are precise, showcasing the fluting of the columns, the intricate volutes of the Ionic capitals, and the vibrant, though subtly aged, colors of the painted elements. The stepped platform is constructed from large, precisely cut marble blocks, leading up to the temple's entrance. The city buildings are rendered with distinct roofs and facades, suggesting a bustling ancient metropolis. The hills in the distance are covered with sparse Mediterranean vegetation, their contours softened by the golden light. The 360 scene is faultless.",
+    "splat": "/worlds/ephesus/world.spz",
+    "collider": "/worlds/ephesus/collider.glb",
+    "thumbnail": "/worlds/ephesus/thumb.webp",
+    "pano": "/worlds/ephesus/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/3f2c734c-2f85-4421-9839-357dae7be85b",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "halicarnassus": {
+    "id": "halicarnassus",
+    "name": "Mausoleum",
+    "era": "greece",
+    "blurb": "The towering tomb of Mausolus at Halicarnassus — a wonder of the world.",
+    "caption": "The scene is a photorealistic depiction of the Mausoleum at Halicarnassus, bathed in warm Mediterranean light, evoking a sense of ancient grandeur and historical accuracy. The towering white marble tomb monument dominates the landscape, rising majestically from a tall, multi-tiered podium. A colonnade of slender Ionic columns encircles the main structure, supporting a stepped pyramid roof that tapers towards the sky. Crowning this elaborate roof is a colossal marble quadriga, a four-horse chariot, meticulously sculpted with dynamic energy. The entire monument is adorned with intricate sculpted friezes and numerous statues, depicting mythological scenes and heroic figures, each detail rendered with precision. Surrounding the mausoleum, the vibrant harbor city of Halicarnassus unfolds, with its ancient buildings and bustling port visible in the middle distance. Beyond the city, the expansive, calm waters of the Mediterranean Sea stretch to the horizon under a clear, bright sky. The architectural elements of the city are consistent with 4th-century BCE design, featuring stone structures and terracotta roofs. The mausoleum stands centrally within the scene, its white marble gleaming against the azure sky and the earthy tones of the city. The city structures are clustered around the base of the mausoleum, extending towards the coastline. The sea occupies the background, providing a serene backdrop to the monumental tomb and the urban sprawl. The 360 scene is faultless.",
+    "splat": "/worlds/halicarnassus/world.spz",
+    "collider": "/worlds/halicarnassus/collider.glb",
+    "thumbnail": "/worlds/halicarnassus/thumb.webp",
+    "pano": "/worlds/halicarnassus/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/23360d57-61eb-4332-b428-56323e05574b",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  },
+  "syracuse": {
+    "id": "syracuse",
+    "name": "Syracuse",
+    "era": "greece",
+    "blurb": "The mighty Greek city of Sicily — home of Archimedes.",
+    "caption": "The scene is a historically accurate, photorealistic depiction of ancient Syracuse on Sicily during the 3rd century BCE, bathed in warm Mediterranean light. The overall tone is majestic and serene, showcasing the grandeur of a prominent Greek colonial city. A massive stone theater, meticulously carved into a verdant hillside, dominates the landscape, its tiers of seats awaiting an audience. Below the theater, a magnificent Doric temple dedicated to Apollo stands proudly, its fluted columns and classical pediment reflecting the architectural prowess of the era. The island of Ortygia, a vital part of the city, is clearly visible, featuring the revered Temple of Athena with its imposing structure and the legendary Arethusa Spring, its waters glistening under the sun. A bustling harbor teems with triremes, their sleek hulls and multiple oars indicating a vibrant maritime trade and naval power. The deep blue Ionian Sea stretches endlessly beyond the harbor, its calm surface reflecting the clear sky. The city's buildings, constructed from light-colored stone, are clustered around the harbor and extend up the hillsides, demonstrating a well-planned urban layout. The theater is situated on the highest part of the hillside, overlooking the city and the sea. The Temple of Apollo is positioned on a prominent rise, offering a commanding view of the surrounding area. Ortygia island is connected to the mainland by a causeway, with the Temple of Athena and the Arethusa Spring located on its eastern side. The harbor is nestled between the mainland and Ortygia, providing a sheltered anchorage for the numerous triremes. The 360 scene is faultless.",
+    "splat": "/worlds/syracuse/world.spz",
+    "collider": "/worlds/syracuse/collider.glb",
+    "thumbnail": "/worlds/syracuse/thumb.webp",
+    "pano": "/worlds/syracuse/pano.png",
+    "worldMarbleUrl": "https://marble.worldlabs.ai/world/53c5af73-5389-42ab-8422-435d81e55441",
+    "transform": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "spawn": [
+      0,
+      0.5,
+      -1
+    ]
+  }
+}

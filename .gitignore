@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.env.local
+.DS_Store
+*.log
+
+# Large generated World Labs assets — too big for GitHub; kept locally and
+# fully described by public/worlds/manifest.json (regenerable via prebake).
+public/worlds/*/world.spz
+public/worlds/*/pano.png
+public/worlds/*/collider.glb
