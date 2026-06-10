@@ -104,8 +104,9 @@ export const CHARACTERS: CharacterDef[] = [
     name: 'Alexander the Great',
     era: 'greece',
     home: 'pella',
+    // ground/yOffset tuned for Pella's hazy aerial splat (see manifest).
     blurb: 'The young Macedonian conqueror who wept for new worlds to conquer.',
-    ground: [8, -14],
+    ground: [0.8, -4],
     scale: 2.05,
     yOffset: 0,
     faceOffset: 0,

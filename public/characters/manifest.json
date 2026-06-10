@@ -74,8 +74,8 @@
     "home": "pella",
     "blurb": "The young Macedonian conqueror who wept for new worlds to conquer.",
     "ground": [
-      1.5,
-      -5
+      0.8,
+      -4
     ],
     "scale": 2.05,
     "yOffset": 0,
