@@ -170,8 +170,8 @@ export const CHARACTERS: CharacterDef[] = [
       'bowl in the other, a mystic faraway entranced expression, ' + STUDIO,
   },
   {
-    id: 'pythagoras', name: 'Pythagoras', era: 'greece', home: 'samos', ground: [2, -6],
-    scale: 2.0, yOffset: 0, faceOffset: 0,
+    id: 'pythagoras', name: 'Pythagoras', era: 'greece', home: 'samos', ground: [0, -3.2],
+    scale: 2.0, yOffset: 0.75, faceOffset: 0,
     blurb: 'The mystic mathematician of Samos — all is number.',
     appearance:
       'Pythagoras of Samos, a Greek philosopher and mathematician in his 50s, long dark beard, a white linen ' +

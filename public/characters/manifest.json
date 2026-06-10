@@ -158,11 +158,11 @@
     "era": "greece",
     "home": "samos",
     "ground": [
-      2,
-      -6
+      0,
+      -3.2
     ],
     "scale": 2,
-    "yOffset": 0,
+    "yOffset": 0.75,
     "faceOffset": 0,
     "blurb": "The mystic mathematician of Samos — all is number.",
     "appearance": "Pythagoras of Samos, a Greek philosopher and mathematician in his 50s, long dark beard, a white linen fillet headband, flowing white robes, a serene mystical expression, holding a small tablet inscribed with a triangular tetractys of dots and geometric figures, standing upright facing forward, full body visible head to toe, neutral A-pose, centered in frame, photorealistic, historically accurate, plain solid white background, soft even studio lighting, sharp focus, ultra detailed",
