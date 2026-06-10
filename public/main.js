@@ -1,6 +1,6 @@
 /* ====== Call of Diogenes — landing site ====== */
 /* Where the "Play" buttons go. Point this at your game build / dev server. */
-const GAME_URL = "/";
+const GAME_URL = "/play.html";
 
 const $  = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
