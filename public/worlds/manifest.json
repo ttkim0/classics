@@ -843,7 +843,8 @@
       0,
       0.5,
       -1
-    ]
+    ],
+    "floorY": -1
   },
   "syracuse": {
     "id": "syracuse",
