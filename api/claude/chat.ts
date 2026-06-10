@@ -4,7 +4,9 @@
  * Anthropic key server-side. Set ANTHROPIC_API_KEY in the Vercel project env.
  */
 import Anthropic from '@anthropic-ai/sdk';
-import { getCharacterPrompt } from '../../server/characters';
+// .js extension required — Vercel compiles to ESM (extensionless relative
+// imports fail at runtime with ERR_MODULE_NOT_FOUND).
+import { getCharacterPrompt } from '../../server/characters.js';
 
 interface ChatMessage { role: 'player' | 'npc'; text: string }
 

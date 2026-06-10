@@ -3,8 +3,10 @@
  * Generates the player's face in the chosen ancient garb (fal flux-pulid) +
  * a transparent cutout. Set FAL_API_KEY in the Vercel env (optional feature).
  */
-import { getSkin, buildAvatarPrompt, AVATAR_NEGATIVE_PROMPT } from '../../shared/skins';
-import { uploadDataUrl, generateAvatar, removeBackground } from '../../server/falai-client';
+// NOTE: .js extensions are required — Vercel compiles these to ESM, where
+// extensionless relative imports fail at runtime (ERR_MODULE_NOT_FOUND).
+import { getSkin, buildAvatarPrompt, AVATAR_NEGATIVE_PROMPT } from '../../shared/skins.js';
+import { uploadDataUrl, generateAvatar, removeBackground } from '../../server/falai-client.js';
 
 // fal avatar generation (upload → flux-pulid → birefnet) takes ~30–40s, which
 // exceeds Vercel's default function timeout. 60s is the safe Pro max and is
