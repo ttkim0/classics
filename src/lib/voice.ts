@@ -12,6 +12,22 @@ function loadVoices() {
 if (typeof window !== 'undefined' && window.speechSynthesis) {
   loadVoices();
   window.speechSynthesis.onvoiceschanged = loadVoices;
+
+  // Browsers gate speech behind a user gesture. Prime the engine on the first
+  // click/keypress so later auto-narration (the guide, NPC replies) actually
+  // plays — otherwise it's silently dropped on many browsers when deployed.
+  const unlock = () => {
+    try {
+      window.speechSynthesis.resume();
+      const u = new SpeechSynthesisUtterance(' ');
+      u.volume = 0;
+      window.speechSynthesis.speak(u);
+    } catch { /* ignore */ }
+    window.removeEventListener('pointerdown', unlock);
+    window.removeEventListener('keydown', unlock);
+  };
+  window.addEventListener('pointerdown', unlock);
+  window.addEventListener('keydown', unlock);
 }
 
 // Known natural-sounding, deeper voices by platform (best first).
@@ -95,6 +111,7 @@ export function speak(text: string, profileKey?: string): void {
   if (v) u.voice = v;
   u.pitch = profile.pitch;
   u.rate = profile.rate;
+  try { window.speechSynthesis.resume(); } catch { /* Chrome sometimes pauses */ }
   window.speechSynthesis.speak(u);
 }
 

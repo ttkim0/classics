@@ -143,10 +143,22 @@ export const useGameStore = create<GameState>((set, get) => ({
 
   loadCharacters: async () => {
     if (get().charactersLoaded) return;
-    try {
-      const res = await fetch('/api/characters/manifest');
+    // Prefer the static manifest (works on static hosts like Vercel with no
+    // backend); fall back to the API route used in local dev.
+    const tryFetch = async (url: string) => {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(String(res.status));
       const data = await res.json();
-      set({ characters: data.characters ?? {}, charactersLoaded: true });
+      return (data.characters ?? data) as Record<string, CharInfo>;
+    };
+    try {
+      let characters: Record<string, CharInfo>;
+      try {
+        characters = await tryFetch('/characters/manifest.json');
+      } catch {
+        characters = await tryFetch('/api/characters/manifest');
+      }
+      set({ characters, charactersLoaded: true });
     } catch {
       set({ characters: {}, charactersLoaded: true });
     }
