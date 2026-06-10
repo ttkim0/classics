@@ -360,9 +360,10 @@
     },
     "spawn": [
       0,
-      0.5,
+      3,
       -1
-    ]
+    ],
+    "floorY": -1
   },
   "thebes": {
     "id": "thebes",
@@ -392,7 +393,8 @@
       0,
       0.5,
       -1
-    ]
+    ],
+    "floorY": -0.8
   },
   "olympia": {
     "id": "olympia",
@@ -663,7 +665,8 @@
       0,
       0.5,
       -1
-    ]
+    ],
+    "floorY": -1.5
   },
   "knossos": {
     "id": "knossos",
