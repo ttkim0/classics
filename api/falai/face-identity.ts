@@ -6,6 +6,10 @@
 import { getSkin, buildAvatarPrompt, AVATAR_NEGATIVE_PROMPT } from '../../shared/skins';
 import { uploadDataUrl, generateAvatar, removeBackground } from '../../server/falai-client';
 
+// fal avatar generation (upload → flux-pulid → birefnet) takes ~30–40s, which
+// exceeds Vercel's default function timeout. Raise it so it isn't killed.
+export const maxDuration = 120;
+
 export default async function handler(req: any, res: any) {
   if (req.method !== 'POST') return res.status(405).json({ error: 'POST only' });
   const { faceImage, skinId } = (req.body ?? {}) as { faceImage?: string; skinId?: string };

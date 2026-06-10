@@ -8,6 +8,8 @@ import { getCharacterPrompt } from '../../server/characters';
 
 interface ChatMessage { role: 'player' | 'npc'; text: string }
 
+export const maxDuration = 30;
+
 export default async function handler(req: any, res: any) {
   if (req.method !== 'POST') return res.status(405).json({ error: 'POST only' });
 
