@@ -120,10 +120,22 @@ export const useGameStore = create<GameState>((set, get) => ({
 
   loadWorlds: async () => {
     if (get().worldsLoaded) return;
-    try {
-      const res = await fetch('/api/worldlabs/manifest');
+    // Prefer the static manifest (served as a plain file in dev AND on static
+    // hosts like Vercel, so it works with no backend). Fall back to the API.
+    const tryFetch = async (url: string) => {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(String(res.status));
       const data = await res.json();
-      set({ worlds: data.worlds ?? {}, worldsLoaded: true });
+      return (data.worlds ?? data) as Record<string, WorldInfo>;
+    };
+    try {
+      let worlds: Record<string, WorldInfo>;
+      try {
+        worlds = await tryFetch('/worlds/manifest.json');
+      } catch {
+        worlds = await tryFetch('/api/worldlabs/manifest');
+      }
+      set({ worlds, worldsLoaded: true });
     } catch {
       set({ worlds: {}, worldsLoaded: true });
     }

@@ -5,6 +5,7 @@ import { RigidBody, CuboidCollider } from '@react-three/rapier';
 import { SparkRenderer, SplatMesh } from '@sparkjsdev/spark';
 import { Box3, Euler, Matrix4, Object3D, Quaternion, Vector3 } from 'three';
 import { useGameStore, type WorldInfo } from '../state/gameStore';
+import { assetUrl } from '../lib/assets';
 import { AthensAgora } from './AthensAgora';
 
 /**
@@ -73,7 +74,7 @@ function estimateFloorY(
 function SplatWorld({ world }: { world: WorldInfo }) {
   const gl = useThree((s) => s.gl);
   const spark = useMemo(() => new SparkRenderer({ renderer: gl }), [gl]);
-  const splat = useMemo(() => new SplatMesh({ url: world.splat }), [world.splat]);
+  const splat = useMemo(() => new SplatMesh({ url: assetUrl(world.splat) }), [world.splat]);
 
   useEffect(() => {
     return () => {
@@ -94,7 +95,7 @@ function SplatWorld({ world }: { world: WorldInfo }) {
 
 /** Trimesh colliders generated from the World Labs collider mesh (invisible). */
 function WorldCollider({ world }: { world: WorldInfo }) {
-  const { scene } = useGLTF(world.collider as string);
+  const { scene } = useGLTF(assetUrl(world.collider as string));
   const cloned = useMemo(() => scene.clone(true), [scene]);
   const { position, rotation, scale } = world.transform;
 
@@ -111,7 +112,7 @@ function WorldCollider({ world }: { world: WorldInfo }) {
  * drop in new zones with no per-zone floor tuning.
  */
 function FloorProbe({ world }: { world: WorldInfo }) {
-  const { scene } = useGLTF(world.collider as string);
+  const { scene } = useGLTF(assetUrl(world.collider as string));
   const setActiveFloorY = useGameStore((s) => s.setActiveFloorY);
   useEffect(() => {
     const y = world.floorY ?? estimateFloorY(scene, world.transform);
