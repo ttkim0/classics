@@ -100,11 +100,7 @@ function clean(text: string): string {
     .trim();
 }
 
-export function speak(text: string, profileKey?: string): void {
-  if (typeof window === 'undefined' || !window.speechSynthesis) return;
-  const spoken = clean(text);
-  if (!spoken) return;
-  const profile = (profileKey && VOICE_PROFILES[profileKey]) || { gender: 'male', pitch: 0.78, rate: 0.92 };
+function emit(spoken: string, profile: VoiceProfile): void {
   window.speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(spoken);
   const v = pickVoice(profile.gender);
@@ -113,6 +109,28 @@ export function speak(text: string, profileKey?: string): void {
   u.rate = profile.rate;
   try { window.speechSynthesis.resume(); } catch { /* Chrome sometimes pauses */ }
   window.speechSynthesis.speak(u);
+}
+
+export function speak(text: string, profileKey?: string): void {
+  if (typeof window === 'undefined' || !window.speechSynthesis) return;
+  const spoken = clean(text);
+  if (!spoken) return;
+  const profile = (profileKey && VOICE_PROFILES[profileKey]) || { gender: 'male', pitch: 0.78, rate: 0.92 };
+
+  if (!cachedVoices.length) loadVoices();
+  if (cachedVoices.length) { emit(spoken, profile); return; }
+
+  // First call right after page load: the voice list often isn't ready yet, and
+  // a speak() with no voices is silently dropped (why the FIRST zone was mute
+  // but later ones spoke). Wait for voices to arrive, then speak.
+  let tries = 0;
+  const iv = window.setInterval(() => {
+    loadVoices();
+    if (cachedVoices.length || ++tries >= 16) {
+      window.clearInterval(iv);
+      emit(spoken, profile);
+    }
+  }, 150);
 }
 
 export function stopSpeaking(): void {

@@ -14,12 +14,17 @@ export function DialogueBox() {
   const [input, setInput] = useState('');
   const inputRef = useRef<HTMLInputElement>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
+  const hadDialogue = useRef(false);
 
   useEffect(() => {
     if (activeNpcId) {
+      hadDialogue.current = true;
       document.exitPointerLock?.();
       setTimeout(() => inputRef.current?.focus(), 50);
-    } else {
+    } else if (hadDialogue.current) {
+      // Only stop speech when an open conversation is CLOSED — not on initial
+      // mount, which would otherwise cancel the arrival guide's first narration.
+      hadDialogue.current = false;
       stopSpeaking();
     }
   }, [activeNpcId]);
